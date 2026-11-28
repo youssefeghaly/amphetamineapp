@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_active">#2E7D32</color>
+    <color name="status_idle">#8A8A8A</color>
+    <color name="status_warn">#E0A100</color>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Amphetamine</string>
+    <string name="service_label">Amphetamine watcher</string>
+    <string name="accessibility_description">Watches which app is in the foreground so Amphetamine can keep the screen on for the apps you choose. It does not read screen content.</string>
+
+    <string name="status_root_needed">Root access needed</string>
+    <string name="status_root_needed_detail">Amphetamine needs superuser once to enable its watcher. Tap Grant root, approve the Magisk prompt, and it handles the rest.</string>
+    <string name="status_root_setup">Setting up root…</string>
+    <string name="status_root_setup_detail">Approve the Magisk superuser prompt. This only happens once.</string>
+    <string name="status_root_denied_detail">Root was not granted. Tap Retry root setup and approve the Magisk prompt.</string>
+    <string name="status_root_failed_detail">Root was granted, but the watcher did not turn on. Tap Retry root setup.</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_paused_detail">Selected apps will not keep the screen on until you turn automation back on.</string>
+    <string name="status_active">Screen kept on</string>
+    <string name="status_watching">Watching for selected apps</string>
+    <string name="status_watching_detail">The screen stays on while one of your selected apps is open, and returns to normal 5 seconds after you leave it.</string>
+    <string name="status_active_detail">%1$s is open. The screen will stay on until you leave the app.</string>
+    <string name="status_active_unknown">A selected app is open. The screen will stay on until you leave it.</string>
+
+    <string name="grant_root">Grant root</string>
+    <string name="retry_root">Retry root setup</string>
+    <string name="automation">Automation</string>
+    <string name="automation_subtitle">Keep the screen on for selected apps</string>
+    <string name="search_hint">Search apps</string>
+    <string name="selected_count">%1$d selected</string>
+    <string name="no_apps">No launchable apps found.</string>
+    <string name="advanced">Advanced</string>
+    <string name="footer">One-time Magisk grant · 5-second grace period · no manual permissions</string>
+
+    <string name="advanced_title">Advanced</string>
+    <string name="fallback_title">Also extend the system screen timeout</string>
+    <string name="fallback_detail">Use only if the screen still turns off while a selected app is open. This writes the system timeout to “never” while active and restores it afterwards. Root setup already grants the needed access; if Android asks, allow “Modify system settings”.</string>
+    <string name="fallback_needs_permission">“Modify system settings” is not granted yet. Tap Save and Android will ask for it.</string>
+    <string name="grant_write_settings">Grant “Modify system settings”</string>
+    <string name="battery_settings">Battery optimization settings</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="how_it_works">How it works</string>
+    <string name="how_it_works_body">On first launch Amphetamine asks Magisk for superuser once. Through that root shell it enables its own accessibility watcher, grants the screen-timeout fallback, and whitelists itself from battery optimization — so you never toggle any permissions yourself.\n\nThird-party apps cannot press LineageOS’s Caffeine tile. This app holds its own screen wake lock for as long as a selected app is in front, and releases it 5 seconds after you leave. Your manual Caffeine tile is untouched.\n\nIf the wake lock is ignored by your ROM, enable the system-timeout fallback in Advanced.</string>
+    <string name="close">Close</string>
+    <string name="app_row_selected">%1$s, selected</string>
+    <string name="app_row_not_selected">%1$s, not selected</string>
+    <string name="settings_unavailable">Could not open that settings screen on this ROM.</string>
+</resources>
